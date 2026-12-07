@@ -34,7 +34,7 @@ target_link_libraries(HanaRedirect PRIVATE
   minhook winhttp wininet ws2_32 crypt32 bcrypt version)
 
 target_compile_definitions(HanaRedirect PRIVATE
-  UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
+  UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX _WINSOCKAPI_)
 
 add_subdirectory(proxy_version)
 add_subdirectory(proxy_winhttp)
