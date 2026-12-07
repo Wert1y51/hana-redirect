@@ -1,4 +1,6 @@
-﻿#include "hooks.h"
+#include <windows.h>
+#include <MinHook.h>
+#include "hooks.h"
 #include "config.h"
 #include "log.h"
 #include <windows.h>
