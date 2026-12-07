@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 
 # Принудительно включаем библиотеку Winsock до всего остального
-add_compile_definitions(_WINSOCKAPI_ WIN32_LEAN_AND_MEAN NOMINMAX UNICODE _UNICODE)
+add_compile_definitions(WIN32_LEAN_AND_MEAN NOMINMAX UNICODE _UNICODE)
 
 include(FetchContent)
 FetchContent_Declare(minhook
