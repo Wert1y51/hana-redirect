@@ -1,0 +1,25 @@
+﻿{
+  "listen": "127.0.0.1",
+  "port": 3551,
+  "httpsToHttp": true,
+  "hosts": {
+    "account-public-service-prod03.ol.epicgames.com": "127.0.0.1",
+    "account-public-service-prod.ol.epicgames.com": "127.0.0.1",
+    "api.epicgames.dev": "127.0.0.1",
+    "fortnite-public-service-prod11.ol.epicgames.com": "127.0.0.1",
+    "fortnitecontent-website-prod07.ol.epicgames.com": "127.0.0.1",
+    "friends-public-service-prod06.ol.epicgames.com": "127.0.0.1",
+    "party-public-service-prod.ol.epicgames.com": "127.0.0.1",
+    "presence-public-service-prod.ol.epicgames.com": "127.0.0.1",
+    "statsproxy-public-service-live.ol.epicgames.com": "127.0.0.1",
+    "lightswitch-public-service-prod06.ol.epicgames.com": "127.0.0.1",
+    "eos-*.epicgames.dev": "127.0.0.1",
+    "*.epicgames.dev": "127.0.0.1"
+  },
+  "passthrough": [
+    "cdn.epicgames.com",
+    "*.akamaized.net",
+    "*.cloudfront.net",
+    "*.epicgames.com.cdn.cloudflare.net"
+  ]
+}
