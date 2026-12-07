@@ -38,3 +38,5 @@ target_link_libraries(HanaRedirect PRIVATE
 
 add_subdirectory(proxy_version)
 add_subdirectory(proxy_winhttp)
+target_link_libraries(version_proxy PRIVATE minhook)
+target_link_libraries(winhttp_proxy PRIVATE minhook)
