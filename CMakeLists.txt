@@ -5,6 +5,9 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 
+# Принудительно включаем библиотеку Winsock до всего остального
+add_compile_definitions(_WINSOCKAPI_ WIN32_LEAN_AND_MEAN NOMINMAX UNICODE _UNICODE)
+
 include(FetchContent)
 FetchContent_Declare(minhook
   GIT_REPOSITORY https://github.com/TsudaKageyu/minhook.git
@@ -32,9 +35,6 @@ target_include_directories(HanaRedirect PRIVATE
 
 target_link_libraries(HanaRedirect PRIVATE
   minhook winhttp wininet ws2_32 crypt32 bcrypt version)
-
-target_compile_definitions(HanaRedirect PRIVATE
-  UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX _WINSOCKAPI_)
 
 add_subdirectory(proxy_version)
 add_subdirectory(proxy_winhttp)
