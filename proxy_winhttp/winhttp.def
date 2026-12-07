@@ -1,4 +1,4 @@
-﻿LIBRARY winhttp
+LIBRARY winhttp
 EXPORTS
     WinHttpOpen = C:\Windows\System32\winhttp.WinHttpOpen
     WinHttpConnect = C:\Windows\System32\winhttp.WinHttpConnect
